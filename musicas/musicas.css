@@ -1,0 +1,58 @@
+body {
+    background-color: black;
+    color: #f15daf;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 40px;
+}
+
+h1 {
+    color: #f15daf;
+    font-size: 50px;
+}
+
+h2 {
+    color: #f15daf;
+}
+
+a {
+    color: #f15daf;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+a:hover {
+    opacity: 0.7;
+}
+
+audio {
+    margin-top: 10px;
+    border-radius: 20px;
+    
+}
+.musicas {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.musica {
+    width: 250px;
+}
+
+.musica img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid #f15daf;
+}
+
+audio {
+    width: 100%;
+    margin-top: 10px;
+    filter: invert(1) hue-rotate(220deg) saturate(5);
+}

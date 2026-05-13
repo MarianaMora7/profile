@@ -1,0 +1,51 @@
+body {
+  background-color: black;
+  color: #f15daf;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 40px;
+}
+
+h1 {
+  font-size: 50px;
+  margin-bottom: 50px;
+}
+
+a {
+  color: #f15daf;
+  text-decoration: none;
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+a:hover {
+  opacity: 0.7;
+}
+
+.fotos {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.foto {
+  background-color: #111;
+  padding: 10px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px #f15daf50;
+  transition: 0.3s;
+}
+
+.foto:hover {
+  transform: scale(1.05);
+}
+
+.foto img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 3px solid #f15daf;
+}
