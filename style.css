@@ -182,3 +182,66 @@
   
     color: #888;
   }
+
+  /* RESPONSIVIDADE CELULAR */
+
+@media (max-width: 768px){
+
+  header{
+    flex-direction: column;
+    gap: 15px;
+
+    padding: 15px 5%;
+  }
+
+  nav{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero{
+    flex-direction: column-reverse;
+
+    text-align: center;
+
+    padding-top: 180px;
+    padding-bottom: 60px;
+
+    gap: 40px;
+  }
+
+  .hero-text h2{
+    font-size: 38px;
+  }
+
+  .hero-text p{
+    font-size: 16px;
+  }
+
+  .hero-image img{
+    width: 250px;
+    height: 250px;
+  }
+
+  section{
+    padding: 80px 5%;
+    text-align: center;
+  }
+
+  section p{
+    max-width: 100%;
+  }
+
+  .cards{
+    justify-content: center;
+  }
+
+  .card{
+    width: 100%;
+    max-width: 300px;
+
+    text-align: center;
+  }
+
+}
